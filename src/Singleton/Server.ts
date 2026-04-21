@@ -1,10 +1,10 @@
 import { Warzone } from "../GeneralClasses/Warzone.js";
 import { BeiruteTrackerAdapter } from "../Adapters/beiruteTrackerAdapter"
-import { BeiruteTracker } from "../TrackZonesAPIs/BeiruteTracker"
-import { TelavivTracker } from "../TrackZonesAPIs/TelavivTracker"
+import { BeiruteTracker } from "../TrackZonesAPIs/BeiruteTracker.js"
+import { TelavivTracker } from "../TrackZonesAPIs/TelavivTracker.js"
 import { TelavivTrackerAdapter } from "../Adapters/telavivTrackerAdapter"
 import { TehranTrackerAdapter } from "../Adapters/tehranTrackerAdapter"
-import { TehranTracker } from "../TrackZonesAPIs/TehranTracker"
+import { TehranTracker } from "../TrackZonesAPIs/TehranTracker.js"
 import { WarzoneObserver } from "../Interfaces/observer/observer"
 import { ServerProxy } from "../Proxy/Proxy"
 
